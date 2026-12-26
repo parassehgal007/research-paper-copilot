@@ -1,0 +1,12 @@
+{
+  "RAG Learning Sample Corpus.pdf": {
+    "sha256": "c737fb11568874ad2606f0de82e6e6a237e0f9ffff08450f1275e569d5ccb054",
+    "chunks": 10,
+    "ingested_at": "2026-12-23T14:59:03.273918+00:00"
+  },
+  "Science of Sourdough Fermentation.pdf": {
+    "sha256": "44168923de982d62fec90075c13a305b667ffdbd57ef97cbd7b86822d3e2810f",
+    "chunks": 25,
+    "ingested_at": "2026-12-26T14:40:43.266111+00:00"
+  }
+}

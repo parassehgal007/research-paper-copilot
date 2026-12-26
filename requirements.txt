@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+chromadb
+pymupdf4llm
+sentence-transformers
+rank-bm25
+fastapi
